@@ -1,0 +1,19 @@
+Title: Machine Learning in Healthcare
+Abstract: This paper explores the applications of machine learning in early disease detection, patient monitoring, and drug discovery.
+Keywords: healthcare, machine learning, diagnostics, AI
+
+Title: Natural Language Processing for Scientific Research
+Abstract: NLP techniques are increasingly used in summarizing literature and automating citation processes in academia.
+Keywords: NLP, research automation, literature mining
+
+Title: Quantum Computing: A New Era of Computation
+Abstract: An introduction to quantum computing, its fundamental principles, and its potential impact on cryptography and optimization.
+Keywords: quantum computing, cryptography, superposition
+
+Title: Renewable Energy Forecasting Using AI
+Abstract: This article discusses how artificial intelligence models help forecast wind and solar power generation to optimize energy grids.
+Keywords: renewable energy, forecasting, AI, grid optimization
+
+Title: Ethics in Artificial Intelligence
+Abstract: A survey of the ethical concerns in AI development including bias, transparency, and accountability.
+Keywords: AI ethics, fairness, bias, accountability
